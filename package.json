@@ -1,0 +1,33 @@
+{
+  "name": "marvelmx",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev:css": "sass src/scss/main.scss public/assets/styles.css --watch",
+    "dev:js": "esbuild src/ts/main.ts --bundle --format=iife --outfile=public/assets/main.js --watch",
+    "dev": "concurrently \"npm run dev:css\" \"npm run dev:js\" \"node server.js\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/droidark/marvelmx.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/droidark/marvelmx/issues"
+  },
+  "homepage": "https://github.com/droidark/marvelmx#readme",
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "esbuild": "^0.27.2",
+    "sass": "^1.97.3",
+    "typescript": "^5.9.3"
+  }
+}
